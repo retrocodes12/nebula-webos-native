@@ -1,5 +1,9 @@
 # Nebula for webOS (native beta)
 
+> **Moved.** Since 2026-12-08 this app lives in [nebula-player/webos-native](https://github.com/retrocodes12/nebula-player/tree/main/webos-native),
+> with this repository's whole history. New releases are `native-v*` there. This repository is archived;
+> its releases (0.4.0 and older) stay downloadable.
+
 Nebula's TV app drawn natively on LG webOS TVs: Rust, SDL2 and OpenGL ES 2,
 no browser. It reads the same Nebula Profile as every other Nebula app (add-ons,
 Continue Watching, My List, settings), and plays through the TV's own decoders.
